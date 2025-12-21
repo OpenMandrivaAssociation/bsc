@@ -7,6 +7,7 @@ Group:      	File tools
 URL:        	https://www.beesoft.org/index.php?id=bsc
 Source:     	http://www.beesoft.org/download/%{name}_%{version}_src.tar.bz2
 BuildRoot:  	%{_tmppath}/%{name}-%{version}-%{release}-buildroot
+BuildRequires:	make
 BuildRequires:	qt4-devel
 BuildRequires:	imagemagick
 
